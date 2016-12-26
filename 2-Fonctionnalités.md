@@ -1,6 +1,6 @@
 Les fonctionnalités de la plateforme Hubble sont déclinées selon trois types d'utilisateurs
 
-**Vision Globale**
+**=>Vision Globale**
 
 
 **=> "analyseurs de données"**
