@@ -2,7 +2,7 @@ Les fonctionnalités de la plateforme Hubble sont déclinées selon trois types 
 
 **=>Vision Globale**
 
-
+![](https://cloud.githubusercontent.com/assets/23455285/21484187/dbffdf5c-cb8e-11e6-8a74-3365d8daf4ed.png)
 
 **=> "analyseurs de données"**
 
