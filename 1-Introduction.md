@@ -1,1 +1,1 @@
-présentation du projet
+La plateforme développée dans le cadre du projet ANR Hubble a pour objectif de capitaliser, d'annoter et de partager des scénarios d'analyses. Les analyses de données sont conduites sur des traces et/ou des données qui proviennent de contextes 'éducationnels'. 
