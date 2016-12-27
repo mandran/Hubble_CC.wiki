@@ -11,7 +11,10 @@ Lors de la première annotation la base de données est remplie à partir de la 
 <p>3- annoter des anciens scénarios d'analyse avec les données existantes dans la BD
 <p>3- lister les scénarios d'analyse extraction à partir des annotations (nuages de mots, cococurrence des termes, proxémie)
 <p>
-![](https://cloud.githubusercontent.com/assets/23455285/21497944/b3b61fbc-cc28-11e6-899d-149c10415dea.png)
+<img src="https://cloud.githubusercontent.com/assets/23455285/21497944/b3b61fbc-cc28-11e6-899d-149c10415dea.png" width=40>
+
+
+![]()
   
 
 
