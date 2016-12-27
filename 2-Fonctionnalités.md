@@ -9,7 +9,8 @@ Lors de la première annotation la base de données est remplie à partir de la 
 <p>1- ajouter des annotations dans la BD, les données sont réparties selon les annotations => voir comment on fait avec la norme xapi
 <p>2- marquer des nouveaux scénarios d'analyse avec les données existantes dans la BD
 <p>3- annoter des anciens scénarios d'analyse avec les données existantes dans la BD
-<p>3- lister les scénarios d'analyse extraction à partir des annotations (nuages de mots, cococurrence des termes  
+<p>3- lister les scénarios d'analyse extraction à partir des annotations (nuages de mots, cococurrence des termes, proxémie)
+  
 
 
 **=> "analyseurs de données"**
