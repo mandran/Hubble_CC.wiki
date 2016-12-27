@@ -9,21 +9,36 @@ Lors de la première annotation la base de données est remplie à partir de la 
 <p>1- ajouter des annotations dans la BD, les données sont réparties selon les annotations => voir comment on fait avec la norme xapi
 <p>2- marquer des nouveaux scénarios d'analyse avec les données existantes dans la BD
 <p>3- annoter des anciens scénarios d'analyse avec les données existantes dans la BD
-<p>3- lister les scénarios d'analyse extraction à partir des annotations (nuages de mots, cococurrence des termes, proxémie)
+<p>4- Fournir un accès aux annotations structurées dans la BD pour pouvoir les modifier sous la forme d'un formulaire
+<p>5- Faire un catalogue des scénarios d'analyse (prendre le travail de Romain et Mathieu)
+<p>6- lister les scénarios d'analyse extraction à partir des annotations (nuages de mots, co-occurrence des termes, proxémie)
 <p> => exemple avec le verbe enseigner => 
 <img src="https://cloud.githubusercontent.com/assets/23455285/21497944/b3b61fbc-cc28-11e6-899d-149c10415dea.png" width=400>
 
 ## Uses Cases
 **=> "analyseurs de données"**
 
-1- saisir en ligne sous forme de rapport  en texte libre une analyse de données 
+<p>1- saisir en ligne sous forme de rapport  en texte libre un scénario d'analyse de données 
 <p>2- Saisir l'information en texte libre dans un cadre pré-structuré avec 4 grandes rubriques : données initiales, pre-traitement opérés sur les données, analyse des données, résultats produits , limites de ces traitements 
-<p>3- Annoter les informations rentrées en texte libre à l'aide de surligneurs de couleur => une sémantique par couleur => variables initiales, données initiales, pre-traitement opérés sur les données, analyse des données, résultats produits , limites de ces traitements
+<p>3- Annoter les informations rentrées en texte libre à l'aide de surligneurs de couleur => une sémantique par couleur => variables initiales, données initiales, pré-traitement opérés sur les données, analyse des données, résultats produits , limites de ces traitements
 <p>4- Accéder aux annotations faites sur ces analyses, les modifier, les supprimer 
 <p>5- Accéder aux formulaires pré-remplis après l'annotation 
 <p>6- Demander un droit d'accès aux annotations faites sur d'autres analyses
-<p>7- Accéder aux annotations faites sur d'autres analyses
+<p>7- Accéder aux annotations faites sur d'autres scénarios d'analyses 
 <p>8- valider les annotations faites par le système avec ce qu'il a appris des annotations précédentes
 
-**=> "analyseurs de données"**
+**=> "Chercheurs en EIAH - Didactiques"**
+<p>1-Accéder aux annotations faites sur des scénarios d'analyses 
+<P>2- avoir accès à un catalogue de scénarios d'analyse 
+<p>3- pouvoir naviguer dans les annotations avec un outil de proxémie
+<p>4- pouvoir enrichir l'annotation des scénarios en fonction des compétences EIAH ou didactique 
+<p>5 accéder aux données, aux codes, aux résultats 
+
+**=> "Enseignants-décideurs"**
+<p>1- Accéder aux annotations faites sur des scénarios d'analyses 
+<P>2- avoir accès à un catalogue de scénarios d'analyse
+<p>3- pouvoir naviguer dans les annotations avec un outil de type 'proxémie'
+
+
+
 
