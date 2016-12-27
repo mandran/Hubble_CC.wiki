@@ -1,4 +1,13 @@
-Architecture de hubble sur Sakura
+## Architecture de Hubble sur Sakura
 
-La plateforme Hubble doit être indépendante pour être déposée sur le serveur de l'ATIEF. 
-la platefrome Hubble sera développée est mise au point sur la plateforme [Sakura](https://github.com/eduble/sakura/wiki/images/archi-sakura.png).
+La plateforme Hubble doit être indépendante pour être, après développement et tests, déposée sur le serveur de l'ATIEF. 
+<p>La platefrome Hubble sera développée et mise au point sur la plateforme [Sakura](https://github.com/eduble/sakura/wiki/images/archi-sakura.png).
+
+Les techniques et frameworks utilisés seront ceux utilisés pour Sakura.
+
+=> voir ce qui est nécessaire par rapport à XAPI
+=> voir ce qui est nécessaire pour implémenter le traitement du texte 
+=> idem pour avoir des nuages de mots ou des "proxémies"
+
+ 
+
