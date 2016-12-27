@@ -1,6 +1,6 @@
 Les fonctionnalités de la plateforme Hubble sont déclinées selon les fonctions attendue du système : automatisation des annotations et selon les trois types d'utilisateurs
 
-**=>Vision Globale**
+## =>Vision Globale
 Lors de la première annotation la base de données est remplie à partir de la sémantique affectée aux couleurs (p.ex, données, traitements, analyses, ... ).  Lors de la seconde annotation, si des mots sont reconnus à partir de ce qui a été intégré lors de la 1ère annotation dans la BD, ils sont surlignés avec les couleurs correspondantes dans le nouveau texte. L'analyseur de données qui est en cours d'annotation valide les annotations du système. 
 
 ![](https://cloud.githubusercontent.com/assets/23455285/21484187/dbffdf5c-cb8e-11e6-8a74-3365d8daf4ed.png)
@@ -10,13 +10,10 @@ Lors de la première annotation la base de données est remplie à partir de la 
 <p>2- marquer des nouveaux scénarios d'analyse avec les données existantes dans la BD
 <p>3- annoter des anciens scénarios d'analyse avec les données existantes dans la BD
 <p>3- lister les scénarios d'analyse extraction à partir des annotations (nuages de mots, cococurrence des termes, proxémie)
-<p>
+<p> => exemple avec le verbe enseigner => 
 <img src="https://cloud.githubusercontent.com/assets/23455285/21497944/b3b61fbc-cc28-11e6-899d-149c10415dea.png" width=400>
 
-
-  
-
-
+## Uses Cases
 **=> "analyseurs de données"**
 
 1- saisir en ligne sous forme de rapport  en texte libre une analyse de données 
