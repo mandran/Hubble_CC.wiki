@@ -5,9 +5,9 @@ La plateforme Hubble doit être indépendante pour être, après développement 
 
 Les techniques et frameworks utilisés seront ceux utilisés pour Sakura.
 
-=> voir ce qui est nécessaire par rapport à XAPI
-=> voir ce qui est nécessaire pour implémenter le traitement du texte 
-=> idem pour avoir des nuages de mots ou des "proxémies"
+<p>=> voir ce qui est nécessaire par rapport à XAPI
+<p>=> voir ce qui est nécessaire pour implémenter le traitement du texte 
+<p>=> idem pour avoir des nuages de mots ou des "proxémies"
 
  
 
