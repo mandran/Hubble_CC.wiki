@@ -3,6 +3,7 @@
 <p>Les utilisateurs de de la plateforme Hubble sont les personnes qui vont construire les analyses de données pour les documenter de manière a pouvoir les rendre partageables, des chercheurs ayant besoin de conduire des analyses de même type et des concepteurs d'EAIH pour introduire ces scénarios d'analyse dans les plateformes. 
 
 ###[Fonctionnalités](https://github.com/mandran/Hubble_CC/wiki/2-Fonctionnalités)
+### 
 ### [Architecture](https://github.com/mandran/Hubble_CC/wiki/3-Architecture)
 ### [Cahier des Charges](https://github.com/mandran/Hubble_CC/wiki/4-Cahier-des-Charges)
 ### [Maquettes](https://github.com/mandran/Hubble_CC/wiki/5-Maquettes)
