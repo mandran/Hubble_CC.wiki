@@ -9,5 +9,7 @@ Les techniques et frameworks utilisés seront ceux utilisés pour Sakura.
 <p>=> voir ce qui est nécessaire pour implémenter le traitement du texte 
 <p>=> idem pour avoir des nuages de mots ou des "proxémies"
 
+modèle conceptuel 
+
  
 
