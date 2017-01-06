@@ -27,19 +27,19 @@ Lors de la première annotation d'un scénario, la base de données est remplie 
 <p>5- Accéder aux formulaires pré-remplis après l'annotation 
 <p>6- Demander un droit d'accès aux annotations faites sur d'autres analyses
 <p>7- Accéder aux annotations faites sur d'autres scénarios d'analyses 
-<p>8- valider les annotations faites par le système avec ce qu'il a appris des annotations précédentes
+<p>8- Valider les annotations faites par le système avec ce qu'il a appris des annotations précédentes
 
 **=> "Chercheurs en EIAH - Didactiques"**
-<p>1-Accéder aux annotations faites sur des scénarios d'analyses 
-<P>2- avoir accès à un catalogue de scénarios d'analyse 
-<p>3- pouvoir naviguer dans les annotations avec un outil de proxémie
-<p>4- pouvoir enrichir l'annotation des scénarios en fonction des compétences EIAH ou didactique 
+<p>1- Accéder aux annotations faites sur des scénarios d'analyses 
+<P>2- Avoir accès à un catalogue de scénarios d'analyse 
+<p>3- Pouvoir naviguer dans les annotations avec un outil de proxémie
+<p>4- Pouvoir enrichir l'annotation des scénarios en fonction des compétences EIAH ou didactique 
 <p>5 accéder aux données, aux codes, aux résultats 
 
 **=> "Enseignants-décideurs"**
 <p>1- Accéder aux annotations faites sur des scénarios d'analyses 
-<P>2- avoir accès à un catalogue de scénarios d'analyse
-<p>3- pouvoir naviguer dans les annotations avec un outil de type 'proxémie'
+<P>2- Avoir accès à un catalogue de scénarios d'analyse
+<p>3- Pouvoir naviguer dans les annotations avec un outil de type 'proxémie'
 
 
 
