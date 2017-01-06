@@ -1,4 +1,6 @@
 => ML :  il n'est pas précisé que les scénarios et leurs sorties seront définis/décrits selon un standard fourni (mis au point par Alexis, Ines et les besoins du lot 2)
+=> NM je n'avais pas compris que des  standards seraient disponibles si c'est la cas je vous laisse les rajouter , quand sera
+ont-t-ils disponibles ?  comment auront ils été validés pour voir s'ils conviennent à tous ? 
 
 ### modèle conceptuel  et liste des concepts 
 
