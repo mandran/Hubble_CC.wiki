@@ -1,7 +1,9 @@
 Les fonctionnalités de la plateforme Hubble sont déclinées selon les fonctions attendues du système : automatisation des annotations et selon les trois types d'utilisateurs
 
+=> Proposition ML : Les fonctionnalités de la plateforme Hubble sont déclinées selon les fonctions attendues du système ( automatisation des annotations et recherche de scénarios) et selon les trois types d'utilisateurs
+
 ## Vision Globale
-Lors de la première annotation la base de données est remplie à partir de la sémantique affectée aux couleurs (p.ex, données, traitements, analyses, ... ).  Lors de la seconde annotation, si des mots sont reconnus à partir de ce qui a été intégré lors de la 1ère annotation dans la BD, ils sont surlignés avec les couleurs correspondantes dans le nouveau texte. L'analyseur de données qui est en cours d'annotation valide les annotations du système. 
+Lors de la première annotation d'un scénario, la base de données est remplie à partir de la sémantique affectée aux couleurs (p.ex : données, traitements, analyses ... ).  Lors de la seconde annotation, si des mots sont reconnus à partir de ce qui a été intégré lors de la 1ère annotation dans la BD, ils sont surlignés avec les couleurs correspondantes dans le nouveau texte. L'analyseur de données qui est en cours d'annotation valide les annotations du système. 
 
 ![](https://cloud.githubusercontent.com/assets/23455285/21484187/dbffdf5c-cb8e-11e6-8a74-3365d8daf4ed.png)
 
