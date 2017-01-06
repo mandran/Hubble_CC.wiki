@@ -2,6 +2,8 @@ Les fonctionnalités de la plateforme Hubble sont déclinées selon les fonction
 
 => Proposition ML : Les fonctionnalités de la plateforme Hubble sont déclinées selon les fonctions attendues du système (automatisation des annotations et recherche de scénarios) et selon les trois types d'utilisateurs
 
+=> ML : je pense qu'il manque une description globale de la plateforme : qu'est-ce qu'elle doit permettre de faire. Là on rentre dans le coeur du sujet sur l'annotation automatique sans vraiment voir ce que l'on peut faire, qui sont les acteurs, et quels sont les rôles / droits.
+
 ## Vision Globale
 Lors de la première annotation d'un scénario, la base de données est remplie à partir de la sémantique affectée aux couleurs (p.ex : données, traitements, analyses ... ).  Lors de la seconde annotation, si des mots sont reconnus à partir de ce qui a été intégré lors de la 1ère annotation dans la BD, ils sont surlignés avec les couleurs correspondantes dans le nouveau texte. L'analyseur de données qui est en cours d'annotation valide les annotations du système. 
 
