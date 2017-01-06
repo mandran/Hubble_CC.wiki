@@ -36,7 +36,7 @@ Lors de la première annotation d'un scénario, la base de données est remplie 
 <p>7- Accéder aux annotations faites sur d'autres scénarios d'analyses 
 <p>8- Valider les annotations faites par le système avec ce qu'il a appris des annotations précédentes
 
-**=> "Chercheurs en EIAH - Didactiques"**
+**=> "Chercheurs en EIAH"**
 <p>1- Accéder aux annotations faites sur des scénarios d'analyses 
 <P>2- Avoir accès à un catalogue de scénarios d'analyse 
 <p>3- Pouvoir naviguer dans les annotations avec un outil de proxémie
