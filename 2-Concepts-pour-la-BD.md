@@ -1,3 +1,5 @@
+=> ML :  il n'est pas précisé que les scénarios et leurs sorties seront définis/décrits selon un standard fourni (mis au point par Alexis, Ines et les besoins du lot 2)
+
 ### modèle conceptuel  et liste des concepts 
 
 ![](https://cloud.githubusercontent.com/assets/23455285/21540579/6115451a-cdb0-11e6-99d0-128b06d32b25.png)
