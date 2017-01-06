@@ -1,15 +1,15 @@
-Les fonctionnalités de la plateforme Hubble sont déclinées selon les fonctions attendues du système : automatisation des annotations et selon les trois types d'utilisateurs
-
-=> Proposition ML : Les fonctionnalités de la plateforme Hubble sont déclinées selon les fonctions attendues du système (automatisation des annotations et recherche de scénarios) et selon les trois types d'utilisateurs
+Les fonctionnalités de la plateforme Hubble sont déclinées selon les fonctions attendues du système (automatisation des annotations et recherche de scénarios) et selon les trois types d'utilisateurs
 
 => ML : je pense qu'il manque une description globale de la plateforme : qu'est-ce qu'elle doit permettre de faire : décrire des scénarios, les rechercher, les commenter et les noter (par la communauté, avec une notion de score), les partager, les faire évoluer (avec la notion de branche à la github), zommer sur un scénario pour arriver sur la plateforme d'Alexis (lot 4), etc. 
-=> NM : je met ce paragrapahe sur l'introduction 
+=> NM : je met ce paragraphe sur l'introduction 
 
 
 => ML A mon avis, il faudrait faire des diagrammes de cas d’utilisation représentant toutes les fonctionnalités (ou cas d’utilisation). Là on rentre dans le coeur du sujet sur l'annotation automatique sans vraiment voir ce que l'on peut faire, qui sont les acteurs, et quels sont les rôles / droits, les différentes étapes. 
 => NM je les avais fait et on m a demandé de décrire les cas d'utilisation voir ci-dessous...je pense que l'on peut compléter la liste ci-dessous et ensuite on fera les schémas ... 
 
 => VL : je pense qu'il faut préciser l'action "Accéder aux annotations faites sur des scénarios d'analyses". En effet, il faut poivoir trouver les scénarios soit en cherchant de type d'analyse ("qualité de qcm"), soit en cherchant les données impliqués ("notes des apprenants"), soit le type de dispositif ("analyse sur moodle"), etc...
+
+=> NM c'est bien ce qui est prévu
 
 
 ## Vision Globale
