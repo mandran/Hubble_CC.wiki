@@ -8,12 +8,12 @@ Lors de la première annotation d'un scénario, la base de données est remplie 
 ![](https://cloud.githubusercontent.com/assets/23455285/21484187/dbffdf5c-cb8e-11e6-8a74-3365d8daf4ed.png)
 
 **=> fonctionnalités du système automatisation des annotations **
-<p>1- ajouter des annotations dans la BD, les données sont réparties selon les annotations => voir comment on fait avec la norme xapi
-<p>2- marquer des nouveaux scénarios d'analyse avec les données existantes dans la BD
-<p>3- annoter des anciens scénarios d'analyse avec les données existantes dans la BD
+<p>1- Ajouter des annotations dans la BD, les données sont réparties selon les annotations => voir comment on fait avec la norme xapi
+<p>2- Marquer des nouveaux scénarios d'analyse avec les données existantes dans la BD
+<p>3- Annoter des anciens scénarios d'analyse avec les données existantes dans la BD
 <p>4- Fournir un accès aux annotations structurées dans la BD pour pouvoir les modifier sous la forme d'un formulaire
 <p>5- Faire un catalogue des scénarios d'analyse (prendre le travail de Romain et Mathieu)
-<p>6- lister les scénarios d'analyse extraction à partir des annotations (nuages de mots, co-occurrence des termes, proxémie)
+<p>6- Lister les scénarios d'analyse extraction à partir des annotations (nuages de mots, co-occurrence des termes, proxémie)
 <p> => exemple avec le verbe enseigner => 
 <img src="https://cloud.githubusercontent.com/assets/23455285/21497944/b3b61fbc-cc28-11e6-899d-149c10415dea.png" width=400>
 
