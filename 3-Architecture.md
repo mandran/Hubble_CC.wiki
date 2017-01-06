@@ -5,6 +5,7 @@ La plateforme Hubble doit être indépendante pour être, après développement 
 => ML : ce n'est pas acté cela, il faut en discuter lors de l'AG Hubble puis en parler au CA ATIEF...
 => NM : ok on attend mais du coté de Grenoble, la platefrome sera sur Sakura 
 
+
 <p>La platefrome Hubble sera développée et mise au point sur la plateforme [Sakura](https://github.com/eduble/sakura/wiki/images/archi-sakura.png).
 
 Les techniques et frameworks utilisés seront ceux utilisés pour Sakura.
