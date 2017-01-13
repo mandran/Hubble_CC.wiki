@@ -39,6 +39,10 @@ Lors de la première annotation d'un scénario, la base de données est remplie 
 <p>6- Demander un droit d'accès aux annotations faites sur d'autres analyses
 <p>7- Accéder aux annotations faites sur d'autres scénarios d'analyses 
 <p>8- Valider les annotations faites par le système avec ce qu'il a appris des annotations précédentes
+<p>9- Evaluer les différentes composantes des scénarios déposés (qualifier les données, les opérateurs et les scénarios)
+
+
+
 
 **=> "Chercheurs en EIAH"**
 <p>1- Accéder aux annotations faites sur des scénarios d'analyses 
@@ -46,11 +50,14 @@ Lors de la première annotation d'un scénario, la base de données est remplie 
 <p>3- Pouvoir naviguer dans les annotations avec un outil de proxémie
 <p>4- Pouvoir enrichir l'annotation des scénarios en fonction des compétences EIAH ou didactique 
 <p>5 accéder aux données, aux codes, aux résultats 
+<p>6- Evaluer les différentes composantes des scénarios déposés qualifier la pertinence, l'utilisabilité et la fiabilité 
+
 
 **=> "Enseignants-décideurs"**
 <p>1- Accéder aux annotations faites sur des scénarios d'analyses 
 <P>2- Avoir accès à un catalogue de scénarios d'analyse
 <p>3- Pouvoir naviguer dans les annotations avec un outil de type 'proxémie'
+<p>4- Evaluer les différentes composantes des scénarios déposés qualifier la pertinence, l'utilisabilité et la fiabilité 
 
 
 
