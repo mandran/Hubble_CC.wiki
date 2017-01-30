@@ -1,4 +1,5 @@
 Les fonctionnalités de la plateforme Hubble sont déclinées selon les fonctions attendues du système (automatisation des annotations et recherche de scénarios) et selon les trois types d'utilisateurs
+<p>
 **Fonctionnalités globales : **
 <p>- Décrire des scénarios,  les commenter et les noter par la communauté, avec une notion de score 
 => reprise des informations produites jusqu'à aujourd'hui => à destination d'une BD
@@ -12,8 +13,10 @@ Les fonctionnalités de la plateforme Hubble sont déclinées selon les fonction
 <p>- Zoomer sur un scénario pour voir l'implémentation dans une plateforme concrète de dépots de données, de traitements et des plateformes d'Alexis (description abstraite des scénario d'analyse) et d'Ines (tableaux de bords) 
 
 
-## Vision Globale
-end user : Accéder à des scénarios d'analyse à destination de  ....
+## Vision Globale par les end-users
+ 
+
+Accéder à des scénarios d'analyse à destination de  ....
 **=> "Chercheurs en EIAH"**
 <p>1- Accéder aux annotations faites sur des scénarios d'analyses 
 <P>2- Avoir accès à un catalogue de scénarios d'analyse 
@@ -27,6 +30,19 @@ end user : Accéder à des scénarios d'analyse à destination de  ....
 <P>2- Avoir accès à un catalogue de scénarios d'analyse
 <p>3- Pouvoir naviguer dans les annotations avec un outil de type 'proxémie'
 <p>4- Evaluer les différentes composantes des scénarios déposés qualifier la pertinence, l'utilisabilité et la fiabilité 
+
+**=> "analyseurs de données"**
+<p>1- Saisir en ligne sous forme de rapport  en texte libre un scénario d'analyse de données 
+<p>2- Saisir l'information en texte libre dans un cadre pré-structuré avec 4 grandes rubriques : données initiales, pre-traitement opérés sur les données, analyse des données, résultats produits , limites de ces traitements 
+<p>3- Annoter les informations rentrées en texte libre à l'aide de surligneurs de couleur => une sémantique par couleur => variables initiales, données initiales, pré-traitement opérés sur les données, analyse des données, résultats produits , limites de ces traitements
+<p>4- Accéder aux annotations faites sur ces analyses, les modifier, les supprimer 
+<p>5- Accéder aux formulaires pré-remplis après l'annotation 
+<p>6- Demander un droit d'accès aux annotations faites sur d'autres analyses
+<p>7- Accéder aux annotations faites sur d'autres scénarios d'analyses 
+<p>8- Valider les annotations faites par le système avec ce qu'il a appris des annotations précédentes
+<p>9- Evaluer les différentes composantes des scénarios déposés (qualifier les données, les opérateurs et les scénarios)
+
+
 
 
 
@@ -47,19 +63,6 @@ Lors de la première annotation d'un scénario, la base de données est remplie 
 <img src="https://cloud.githubusercontent.com/assets/23455285/21497944/b3b61fbc-cc28-11e6-899d-149c10415dea.png" width=400>
 
 ## Uses Cases
-
-
-
-**=> "analyseurs de données"**
-<p>1- Saisir en ligne sous forme de rapport  en texte libre un scénario d'analyse de données 
-<p>2- Saisir l'information en texte libre dans un cadre pré-structuré avec 4 grandes rubriques : données initiales, pre-traitement opérés sur les données, analyse des données, résultats produits , limites de ces traitements 
-<p>3- Annoter les informations rentrées en texte libre à l'aide de surligneurs de couleur => une sémantique par couleur => variables initiales, données initiales, pré-traitement opérés sur les données, analyse des données, résultats produits , limites de ces traitements
-<p>4- Accéder aux annotations faites sur ces analyses, les modifier, les supprimer 
-<p>5- Accéder aux formulaires pré-remplis après l'annotation 
-<p>6- Demander un droit d'accès aux annotations faites sur d'autres analyses
-<p>7- Accéder aux annotations faites sur d'autres scénarios d'analyses 
-<p>8- Valider les annotations faites par le système avec ce qu'il a appris des annotations précédentes
-<p>9- Evaluer les différentes composantes des scénarios déposés (qualifier les données, les opérateurs et les scénarios)
 
 
 
