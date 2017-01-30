@@ -12,13 +12,24 @@ Les fonctionnalités de la plateforme Hubble sont déclinées selon les fonction
 <p>- Zoomer sur un scénario pour voir l'implémentation dans une plateforme concrète de dépots de données, de traitements et des plateformes d'Alexis (description abstraite des scénario d'analyse) et d'Ines (tableaux de bords) 
 
 
-=> VL : je pense qu'il faut préciser l'action "Accéder aux annotations faites sur des scénarios d'analyses". En effet, il faut poivoir trouver les scénarios soit 
-
-=> NM c'est bien ce qui est prévu
-
-
 ## Vision Globale
 end user : Accéder à des scénarios d'analyse à destination de  ....
+**=> "Chercheurs en EIAH"**
+<p>1- Accéder aux annotations faites sur des scénarios d'analyses 
+<P>2- Avoir accès à un catalogue de scénarios d'analyse 
+<p>3- Pouvoir naviguer dans les annotations avec un outil de proxémie
+<p>4- Pouvoir enrichir l'annotation des scénarios en fonction des compétences EIAH 
+<p>5- Accéder aux données, aux codes, aux résultats 
+<p>6- Evaluer les différentes composantes des scénarios déposés qualifier la pertinence, l'utilisabilité et la fiabilité
+ 
+**=> "Enseignants-décideurs"**
+<p>1- Accéder aux annotations faites sur des scénarios d'analyses 
+<P>2- Avoir accès à un catalogue de scénarios d'analyse
+<p>3- Pouvoir naviguer dans les annotations avec un outil de type 'proxémie'
+<p>4- Evaluer les différentes composantes des scénarios déposés qualifier la pertinence, l'utilisabilité et la fiabilité 
+
+
+
 
 ##Constitution de la base de données 
 Lors de la première annotation d'un scénario, la base de données est remplie à partir de la sémantique affectée aux couleurs (p.ex : données, traitements, analyses ... ).  Lors de la seconde annotation, si des mots sont reconnus à partir de ce qui a été intégré lors de la 1ère annotation dans la BD, ils sont surlignés avec les couleurs correspondantes dans le nouveau texte. L'analyseur de données qui est en cours d'annotation valide les annotations du système. 
@@ -36,21 +47,6 @@ Lors de la première annotation d'un scénario, la base de données est remplie 
 <img src="https://cloud.githubusercontent.com/assets/23455285/21497944/b3b61fbc-cc28-11e6-899d-149c10415dea.png" width=400>
 
 ## Uses Cases
-
-**=> "Chercheurs en EIAH"**
-<p>1- Accéder aux annotations faites sur des scénarios d'analyses 
-<P>2- Avoir accès à un catalogue de scénarios d'analyse 
-<p>3- Pouvoir naviguer dans les annotations avec un outil de proxémie
-<p>4- Pouvoir enrichir l'annotation des scénarios en fonction des compétences EIAH 
-<p>5- Accéder aux données, aux codes, aux résultats 
-<p>6- Evaluer les différentes composantes des scénarios déposés qualifier la pertinence, l'utilisabilité et la fiabilité
- 
-**=> "Enseignants-décideurs"**
-<p>1- Accéder aux annotations faites sur des scénarios d'analyses 
-<P>2- Avoir accès à un catalogue de scénarios d'analyse
-<p>3- Pouvoir naviguer dans les annotations avec un outil de type 'proxémie'
-<p>4- Evaluer les différentes composantes des scénarios déposés qualifier la pertinence, l'utilisabilité et la fiabilité 
-
 
 
 
