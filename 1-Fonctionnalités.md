@@ -1,23 +1,18 @@
 Les fonctionnalités de la plateforme Hubble sont déclinées selon les fonctions attendues du système (automatisation des annotations et recherche de scénarios) et selon les trois types d'utilisateurs
 **Fonctionnalités globales : **
-<p>- décrire des scénarios,  les commenter et les noter par la communauté, avec une notion de score 
+<p>- Décrire des scénarios,  les commenter et les noter par la communauté, avec une notion de score 
 => reprise des informations produites jusqu'à aujourd'hui => à destination d'une BD
 
-<p>- chercher des scénarios par des types d'interrogations divers (full text, ...) 
+<p>- Chercher des scénarios par des types d'interrogations divers (full text, ...) (en cherchant de type d'analyse ("qualité de qcm"), soit en cherchant les données impliqués ("notes des apprenants"), soit le type de dispositif ("analyse sur moodle"), etc...) 
 => maquettage et vision du catalogue de Mathieu 
 
-<p>- les partager, les faire évoluer, la notion de fork 
+<p>- Les partager, les faire évoluer, la notion de fork 
 =>problème du coté itératif du scénario d'analyse comment faire ? 
 
-<p>- zoomer sur un scénario pour voir l'implémentation dans une plateforme concrète de dépots de données, de traitements et des plateformes d'Alexis (description abstraite des scénario d'analyse) et d'Ines (tableaux de bords) 
- 
-=> 
+<p>- Zoomer sur un scénario pour voir l'implémentation dans une plateforme concrète de dépots de données, de traitements et des plateformes d'Alexis (description abstraite des scénario d'analyse) et d'Ines (tableaux de bords) 
 
 
-=> ML A mon avis, il faudrait faire des diagrammes de cas d’utilisation représentant toutes les fonctionnalités (ou cas d’utilisation). Là on rentre dans le coeur du sujet sur l'annotation automatique sans vraiment voir ce que l'on peut faire, qui sont les acteurs, et quels sont les rôles / droits, les différentes étapes. 
-=> NM je les avais fait et on m a demandé de décrire les cas d'utilisation voir ci-dessous...je pense que l'on peut compléter la liste ci-dessous et ensuite on fera les schémas ... 
-
-=> VL : je pense qu'il faut préciser l'action "Accéder aux annotations faites sur des scénarios d'analyses". En effet, il faut poivoir trouver les scénarios soit en cherchant de type d'analyse ("qualité de qcm"), soit en cherchant les données impliqués ("notes des apprenants"), soit le type de dispositif ("analyse sur moodle"), etc...
+=> VL : je pense qu'il faut préciser l'action "Accéder aux annotations faites sur des scénarios d'analyses". En effet, il faut poivoir trouver les scénarios soit 
 
 => NM c'est bien ce qui est prévu
 
