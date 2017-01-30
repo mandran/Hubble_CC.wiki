@@ -58,11 +58,11 @@ Lors de la première annotation d'un scénario, la base de données est remplie 
 <p>3- Annoter des anciens scénarios d'analyse avec les données existantes dans la BD
 <p>4- Fournir un accès aux annotations structurées dans la BD pour pouvoir les modifier sous la forme d'un formulaire
 <p>5- Faire un catalogue des scénarios d'analyse (prendre le travail de Romain et Mathieu)
-<p>6- Lister les scénarios d'analyse extraction à partir des annotations (nuages de mots, co-occurrence des termes, proxémie)
+<p>6- Lister les scénarios d'analyse extraction à partir des annotations (en texte plein, par certains champs des BD, en nuages de mots, co-occurrence des termes et proxémie)
 <p> => exemple avec le verbe enseigner => 
 <img src="https://cloud.githubusercontent.com/assets/23455285/21497944/b3b61fbc-cc28-11e6-899d-149c10415dea.png" width=400>
 
-## Uses Cases
+
 
 
 
